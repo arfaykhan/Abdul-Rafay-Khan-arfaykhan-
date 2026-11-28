@@ -28,6 +28,6 @@ I build custom websites, web apps, and tools for clients and businesses in Pakis
 - **[Webbuilder](https://github.com/arfaykhan/webbuilder)**: drag-and-drop website builder
 
 ## 📫 Work with me
-- Portfolio: [your-site.com]([https://your-site.com](https://abdulrafaykhan.vercel.app/))
+- Portfolio: [your-site.com](https://abdulrafaykhan.vercel.app/)
 - LinkedIn: [your-profile](https://www.linkedin.com/in/abdul-rafay-khan-b642a7407/)
 - Email:    rafayahmed258@email.com
